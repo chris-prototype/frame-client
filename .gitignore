@@ -1,7 +1,7 @@
 # .gitignore and .gitattributes are used to configure git
 
 # publish directory
-_dist-vite/
+_vite-out/
 
 # begings with _private
 _private*
