@@ -15,15 +15,15 @@
     ]
   },
   "dependencies": {
-    "@reduxjs/toolkit": "latest",
-    "frame-arc": "latest",
-    "react": "latest",
-    "react-dom": "latest",
-    "react-redux": "latest"
+    "@reduxjs/toolkit": "^2.16.0",
+    "frame-arc": "^1.4.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-redux": "^9.3.1"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "latest",
-    "standard": "latest",
-    "vite": "latest"
+    "@vitejs/plugin-react": "^6.3.1",
+    "standard": "^17.1.2",
+    "vite": "^8.4.1"
   }
 }

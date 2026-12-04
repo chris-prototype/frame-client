@@ -1,0 +1,29 @@
+{
+  "comments": "npm automatically sets 'latest' when author publishes",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "standard": {
+    "env": [
+      "browser"
+    ],
+    "ignore": [
+      "_vite-out/",
+      "_vite-public/"
+    ]
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "latest",
+    "frame-arc": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-redux": "latest"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "latest",
+    "standard": "latest",
+    "vite": "latest"
+  }
+}

@@ -6,3 +6,7 @@ gh-remove() {
   git commit -m "Stop tracking Vite build output"
   git push
 }
+
+get-url() {
+    echo "https://$REPLIT_DEV_DOMAIN"
+}
