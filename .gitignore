@@ -1,5 +1,8 @@
 # .gitignore and .gitattributes are used to configure git
 
+# replit
+.replit
+
 # publish directory
 _vite-out/
 
