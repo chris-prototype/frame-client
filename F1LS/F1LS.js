@@ -1,4 +1,5 @@
-// this file is for possible future use
+// low level interface for localStorage
+// used by F1LSArticles.js which is used by Redux middleware
 
 export const LS = {
   get (key) {
