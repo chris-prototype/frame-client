@@ -1,3 +1,8 @@
+/*
+A simpler solution for local persistence involved setting up middleware for Redux
+making this file decprecated.  Saving in case needed later.
+*/
+
 import { LS } from './F1LS'
 const ARTICLES_KEY = 'cached_articles'
 
