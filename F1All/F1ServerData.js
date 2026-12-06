@@ -7,7 +7,6 @@ import { getCache, saveCache } from '../F1LS/F1LSArticles.js';
 (() => {
   const urls = Helper.getURLs(true)
   const cache = getCache()
-  console.log(cache?.articles?.length);
   if (cache?.articles?.length > 0) {
       console.logD('DEBUG: L2 : F1-Data: localStorage utilized: ' + cache.articles.length + ' articles loaded', '#34A853')
     store.dispatch(initializeArticles(cache.articles))
