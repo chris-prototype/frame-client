@@ -23,7 +23,7 @@ jobs:
           node-version: 24
 
       - name: Run download_json.js
-        run: node download_json.js
+        run: node _scripts/download_json.js
 
       # echo "..." prevents fail on no changes to commit
       - name: Commit and push changes
