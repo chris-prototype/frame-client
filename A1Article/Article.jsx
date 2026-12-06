@@ -5,15 +5,16 @@ const handleImageError = (error) => {
   console.logD('DEBUG: L4 : F1-Page-A1Article-Article : Image(s) not Found: ' + ++count)
   console.log(error.target.currentSrc)
 }
-export function Article ({ article }) {
-  const { title, link, image, summary, tag, domain } = article
-  const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-')
+
+export function Article ({ article }) { 
+  const { title, link, image, summary, tag, domain, _id } = article
+  const image_name = _id;
   const extension = new URL(image).pathname.split('.').pop()
-  const location = '/_images-lfs/' + slug + '.' + extension
+  const location = '/_images-lfs/' + image_name + '.' + extension
   return (
     <div className='__article-outer-outer'>
       <div className='__article-outer'>
-        <article id={slug} className='__article'>
+        <article id={image_name} className='__article'>
           <a className='article_link' href={link} target='_blank' rel='noreferrer'>
             <img className='article_link_image' src={location} alt={title} onError={handleImageError} />
           </a>
